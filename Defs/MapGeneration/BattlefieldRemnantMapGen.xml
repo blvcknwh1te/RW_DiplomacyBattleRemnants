@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <MapGeneratorDef ParentName="MapCommonBase">
+    <defName>DBR_BattlefieldRemnant</defName>
+    <genSteps>
+      <li>DBR_BattleRemnantRuins</li>
+      <li>DBR_BattleRemnantDebris</li>
+    </genSteps>
+  </MapGeneratorDef>
+
+  <!-- denser ruins than default ScatterRuinsSimple -->
+  <GenStepDef>
+    <defName>DBR_BattleRemnantRuins</defName>
+    <order>760</order>
+    <genStep Class="GenStep_ScatterRuinsSimple">
+      <allowInWaterBiome>false</allowInWaterBiome>
+      <countPer10kCellsRange>4~8</countPer10kCellsRange>
+      <canBeOnEdge>true</canBeOnEdge>
+      <ignoreUsedRects>true</ignoreUsedRects>
+    </genStep>
+  </GenStepDef>
+
+  <GenStepDef>
+    <defName>DBR_BattleRemnantDebris</defName>
+    <order>965</order>
+    <genStep Class="DiplomacyBattleRemnants.GenStep_BattleRemnantDebris" />
+  </GenStepDef>
+
+</Defs>

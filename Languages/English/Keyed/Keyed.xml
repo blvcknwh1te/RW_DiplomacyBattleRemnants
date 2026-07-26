@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <DBR_LetterLabel>Battlefield remnant</DBR_LetterLabel>
+  <DBR_LetterText>The battle between {0} and {1} is over. A scarred battlefield remains at this location.</DBR_LetterText>
+  <DBR_InspectFactions>{0} vs {1}</DBR_InspectFactions>
+  <DBR_DdMissing>Dynamic Diplomacy Continued is not active — battle remnant hooks disabled.</DBR_DdMissing>
+
+</LanguageData>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <WorldObjectDef ParentName="StaticWorldObjectBase">
+    <defName>DBR_BattlefieldRemnant</defName>
+    <label>battlefield remnant</label>
+    <description>The scar of a recent faction battle. Ruined walls, debris and traces of fighting remain on this tile.</description>
+    <worldObjectClass>DiplomacyBattleRemnants.BattlefieldRemnant</worldObjectClass>
+    <texture>World/WorldObjects/Ambush</texture>
+    <expandingIcon>true</expandingIcon>
+    <expandingIconTexture>World/WorldObjects/Expanding/Ambush</expandingIconTexture>
+    <expandingIconPriority>25</expandingIconPriority>
+    <expandMore>true</expandMore>
+    <mapGenerator>DBR_BattlefieldRemnant</mapGenerator>
+    <comps>
+      <li Class="WorldObjectCompProperties_FormCaravan" />
+      <li Class="WorldObjectCompProperties_TimedDetectionRaids" />
+    </comps>
+  </WorldObjectDef>
+
+</Defs>

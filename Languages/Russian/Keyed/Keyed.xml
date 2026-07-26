@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <DBR_LetterLabel>Остатки поля боя</DBR_LetterLabel>
+  <DBR_LetterText>Битва между {0} и {1} закончилась. На этом месте остались следы сражения.</DBR_LetterText>
+  <DBR_InspectFactions>{0} против {1}</DBR_InspectFactions>
+  <DBR_DdMissing>Dynamic Diplomacy Continued не активен — хуки остатков поля боя отключены.</DBR_DdMissing>
+
+</LanguageData>
